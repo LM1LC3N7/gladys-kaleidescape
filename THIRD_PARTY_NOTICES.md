@@ -44,3 +44,5 @@ SOFTWARE.
 The structure of the app, the `/data` store, the command budget, the state
 publisher (300 states per minute) and the handler wiring follow integrations
 of the same author, under the Apache License 2.0 of this repository.
+
+Kaleidescape and its logo are trademarks of Kaleidescape, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Kaleidescape, Inc.

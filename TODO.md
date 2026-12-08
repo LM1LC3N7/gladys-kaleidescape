@@ -186,3 +186,4 @@ up to date at the end of every milestone.
   showing another state marks the move, and only its target seen after it
   (or the expiry) lifts it. So a PLAY sent while the movie still played
   keeps Stop from taking "already stopped" until the PLAY is seen applied.
+- 2026-12-08 — Logo: permitted; press kit linked from https://www.kaleidescape.com/brand-resources/ (Kaleidescape-Logo-Horizontal-Charcoal-on-White.png, 2000x391, https://www.kaleidescape.com/images/static/press-kit/logos/Kaleidescape-Logo-Horizontal-Charcoal-on-White.png, copied as is to assets/logo.png); the logo guidelines PDF (https://www.kaleidescape.com/pdfs/Kaleidescape-Logo-Guidelines-2026.pdf, read with pdftotext) forbid nothing; holder read in https://www.kaleidescape.com/legal/: Kaleidescape, Inc.

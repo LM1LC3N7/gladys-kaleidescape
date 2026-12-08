@@ -110,3 +110,5 @@ regardez n'y est écrit. Rien ne sort de votre réseau local.
   principale).
 - Jamais testé avec un vrai appareil : les réponses réelles peuvent
   différer.
+
+Kaleidescape et son logo sont des marques de Kaleidescape, Inc. Cette intégration est non officielle, sans lien avec Kaleidescape, Inc. ni approuvée par Kaleidescape, Inc.

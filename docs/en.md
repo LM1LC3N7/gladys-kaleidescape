@@ -104,3 +104,5 @@ there. Nothing leaves your local network.
   volume).
 - A player with several zones is seen as one device (main zone).
 - Never tested with a real device: real answers may differ.
+
+Kaleidescape and its logo are trademarks of Kaleidescape, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Kaleidescape, Inc.
